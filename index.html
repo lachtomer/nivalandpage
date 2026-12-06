@@ -28,150 +28,62 @@
   <meta name="twitter:description" content="המקום שבו המברשת פוגשת את הנפש. סדנאות איפור תרפי לנשים, אם ובת, חברות וארגונים.">
   <meta name="twitter:image" content="https://www.nivaviola.com/assets/images/og-share.jpg">
 
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <!-- Resource hints & critical assets -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="assets/fonts/GveretLevin-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/images/hero-brushes.webp" as="image" type="image/webp">
+
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
-  <script id="tailwind-config">
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            "surface-variant": "#f7daf4",
-            "on-secondary-fixed-variant": "#70343e",
-            "surface-tint": "#7c5454",
-            "secondary-container": "#feaab6",
-            "surface-container": "#ffe7fb",
-            "surface-container-low": "#ffeffb",
-            "primary-container": "#d4a3a3",
-            "on-surface": "#271528",
-            "secondary-fixed-dim": "#ffb2bc",
-            "on-secondary": "#ffffff",
-            "outline-variant": "#d4c2c2",
-            "surface": "#fff7fa",
-            "primary": "#7c5454",
-            "on-background": "#271528",
-            "on-primary": "#ffffff",
-            "on-surface-variant": "#504444",
-            "secondary": "#8c4b55",
-            "surface-container-highest": "#f7daf4",
-            "surface-container-high": "#fddffa",
-            "inverse-surface": "#3d2a3e",
-          },
-          borderRadius: {
-            DEFAULT: "8px",
-            lg: "16px",
-            xl: "24px",
-            full: "9999px",
-          },
-          spacing: {
-            "margin-desktop": "64px",
-            "margin-mobile": "20px",
-            "container-max": "1200px",
-            "section-gap": "80px",
-          },
-          fontFamily: {
-            display: ["Hanken Grotesk", "sans-serif"],
-            body: ["Manrope", "sans-serif"],
-            brand: ["Gveret Levin", "cursive"],
-          },
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script src="assets/js/main.js" defer></script>
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthAndBeautyBusiness",
+    "name": "איפור תרפי • Makeup Therapy",
+    "url": "https://www.nivaviola.com/",
+    "image": "https://www.nivaviola.com/assets/images/og-share.jpg",
+    "description": "המקום שבו המברשת פוגשת את הנפש. סדנאות איפור תרפי לנשים, אם ובת, חברות וארגונים — להאיר את מי שאת כבר.",
+    "founder": {
+      "@type": "Person",
+      "name": "ניבה",
+      "jobTitle": "מטפלת באמנות ומאפרת מקצועית"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "סדנאות איפור תרפי",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "סדנה פרטית לאחת",
+            "description": "פסק זמן מוחלט של שעה וחצי (אחת על אחת) המוקדש כולו רק לך."
+          }
         },
-      },
-    };
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "סדנה זוגית - אם ובת",
+            "description": "טקס מעבר מקרב ומרגש שבונה דיאלוג בריא מול המראה ומחזק את הקשר הנשי במשפחה."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "סדנה קבוצתית",
+            "description": "חוויה נשית מרימה, חגיגית ומלאת אנרגיה לקבוצת חברות או נשים שרוצות לקרון יחד."
+          }
+        }
+      ]
+    }
+  }
   </script>
-  <style>
-    @font-face {
-      font-family: "Gveret Levin";
-      src: url("assets/fonts/GveretLevin-Regular.ttf") format("truetype");
-      font-weight: 400;
-      font-style: normal;
-      font-display: swap;
-    }
-    body {
-      background-color: #fff7fa;
-      color: #271528;
-      min-height: max(884px, 100dvh);
-    }
-    .material-symbols-outlined {
-      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-    }
-    .glass-card {
-      background: rgba(255, 255, 255, 0.75);
-      backdrop-filter: blur(12px);
-      border: 1px solid rgba(140, 75, 85, 0.12);
-    }
-    .shadow-soft {
-      box-shadow: 0 10px 30px -5px rgba(212, 163, 163, 0.2);
-    }
-    .workshop-details dt {
-      font-weight: 600;
-      color: #8c4b55;
-      margin-top: 0.75rem;
-    }
-    .workshop-details dt:first-child {
-      margin-top: 0;
-    }
-    .workshop-details dd {
-      margin-top: 0.25rem;
-      color: #504444;
-      line-height: 1.65;
-    }
-    .workshop-card {
-      overflow: hidden;
-      padding: 0;
-    }
-    .workshop-media {
-      position: relative;
-      width: 100%;
-      height: 200px;
-      overflow: hidden;
-    }
-    .workshop-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-    .workshop-media-duo {
-      position: relative;
-      width: 100%;
-      height: 200px;
-      overflow: hidden;
-    }
-    .workshop-media-duo img:first-child {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-    }
-    .workshop-body {
-      padding: 1.5rem 1.75rem 1.75rem;
-      display: flex;
-      flex-direction: column;
-      flex-grow: 1;
-    }
-    .workshop-kicker {
-      color: #8c4b55;
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.02em;
-      margin-bottom: 0.65rem;
-    }
-    /* RTL select: native caret overlaps Hebrew text — custom arrow on the left instead */
-    #workshop {
-      -webkit-appearance: none;
-      -moz-appearance: none;
-      appearance: none;
-      background-color: #ffe7fb;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%238c4b55'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");
-      background-repeat: no-repeat;
-      background-position: left 0.85rem center;
-      background-size: 1.15rem 1.15rem;
-      padding-left: 2.75rem;
-      padding-right: 0.85rem;
-    }
-    #workshop::-ms-expand {
-      display: none;
-    }
-  </style>
 </head>
 <body class="font-body text-base overflow-x-hidden">
 
@@ -185,8 +97,10 @@
         <a class="hover:text-secondary transition-colors" href="#about">אודות</a>
         <a class="hover:text-secondary transition-colors" href="#contact">יצירת קשר</a>
       </nav>
-      <a href="#contact" class="md:hidden text-primary shrink-0" aria-label="יצירת קשר">
-        <span class="material-symbols-outlined">mail</span>
+      <a href="#contact" class="md:hidden text-primary shrink-0 inline-flex items-center justify-center" aria-label="יצירת קשר">
+        <svg class="w-6 h-6" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true" focusable="false">
+          <path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280L160-640v400h640v-400L480-440Zm0-80 320-200H160l320 200ZM160-640v-80 480-400Z"/>
+        </svg>
       </a>
       <!-- Second in RTL = left side -->
       <a href="#hero" class="flex items-center gap-2 text-primary shrink-0 font-brand" dir="ltr">
@@ -202,10 +116,13 @@
   <main>
 
     <!-- Hero -->
-    <section class="relative min-h-[680px] md:min-h-[760px] flex items-center overflow-hidden" id="hero">
+    <section class="relative min-h-[680px] md:min-h-[760px] flex items-center overflow-hidden scroll-mt-20" id="hero">
       <div class="absolute inset-0 z-0">
         <div class="absolute inset-0 bg-gradient-to-l from-surface via-surface/50 to-surface/20 z-10"></div>
-        <img src="assets/images/hero-brushes.jpg" alt="" class="w-full h-full object-cover object-center" width="1600" height="900">
+        <picture class="block w-full h-full">
+          <source srcset="assets/images/hero-brushes.webp" type="image/webp">
+          <img src="assets/images/hero-brushes.jpg" alt="" class="w-full h-full object-cover object-center" width="512" height="279" fetchpriority="high" decoding="async">
+        </picture>
       </div>
       <div class="relative z-20 w-full px-5 md:px-16 max-w-[1200px] mx-auto py-16 md:py-24">
         <div class="max-w-2xl glass-card rounded-2xl p-8 md:p-10 shadow-soft">
@@ -224,14 +141,16 @@
           </p>
           <a href="#workshops" class="inline-flex items-center gap-2 bg-primary text-on-primary px-8 py-4 rounded-lg font-semibold text-sm active:scale-95 transition-transform shadow-soft">
             בחרי את החוויה המדויקת עבורך
-            <span class="material-symbols-outlined text-lg">arrow_downward</span>
+            <svg class="w-[18px] h-[18px] shrink-0" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M440-800v487L216-537l-56 57 320 320 320-320-56-57-224 224v-487h-80Z"/>
+            </svg>
           </a>
         </div>
       </div>
     </section>
 
     <!-- About me -->
-    <section class="py-20 md:py-28 bg-surface-container-low" id="about">
+    <section class="py-20 md:py-28 bg-surface-container-low scroll-mt-20" id="about">
       <div class="px-5 md:px-16 max-w-[1200px] mx-auto">
         <div class="grid md:grid-cols-2 gap-12 md:gap-20 items-start md:items-center">
           <div class="space-y-5 text-right order-2 md:order-1">
@@ -261,18 +180,21 @@
             </p>
           </div>
           <div class="relative w-full max-w-[360px] md:max-w-[440px] mx-auto rounded-xl overflow-hidden shadow-soft order-1 md:order-2">
-            <img src="assets/images/niva-portrait.png" alt="ניבה — איפור תרפי" class="w-full h-auto block" width="768" height="1024">
+            <picture class="block w-full">
+              <source srcset="assets/images/niva-portrait.webp" type="image/webp">
+              <img src="assets/images/niva-portrait.png" alt="ניבה — איפור תרפי" class="w-full h-auto block" width="768" height="1024" loading="lazy" decoding="async">
+            </picture>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Workshops -->
-    <section class="py-16 md:py-24 bg-surface" id="workshops">
+    <section class="py-16 md:py-24 bg-surface scroll-mt-20" id="workshops">
       <div class="px-5 md:px-16 max-w-[1200px] mx-auto">
         <div class="text-center mb-12 md:mb-16">
           <h2 class="font-display font-semibold text-2xl md:text-3xl text-primary mb-2">
-            🔮 בחרי את החוויה המדויקת עבורך:
+            <span aria-hidden="true">🔮</span> בחרי את החוויה המדויקת עבורך:
           </h2>
         </div>
 
@@ -281,7 +203,10 @@
           <!-- Option 1 — private 1:1 -->
           <article class="glass-card workshop-card rounded-xl flex flex-col h-full shadow-soft hover:-translate-y-1 transition-all duration-300">
             <div class="workshop-media">
-              <img src="assets/images/workshop-private.png" alt="סדנה פרטית — מפגש אישי">
+              <picture class="block w-full h-full">
+                <source srcset="assets/images/workshop-private.webp" type="image/webp">
+                <img src="assets/images/workshop-private.png" alt="סדנה פרטית — מפגש אישי" width="1024" height="880" loading="lazy" decoding="async">
+              </picture>
             </div>
             <div class="workshop-body">
               <p class="workshop-kicker">אחת על אחת</p>
@@ -296,7 +221,7 @@
                 <dt>התוצאה</dt>
                 <dd>תצאי עם תחושת מסוגלות עצמית גבוהה, כלים פרקטיים המותאמים בדיוק למבנה הפנים שלך, ודף מזכרת טיפולי שילווה את הבקרים שלך באהבה.</dd>
               </dl>
-              <a href="#contact" class="block text-center bg-primary text-on-primary py-3 rounded-lg font-semibold text-sm active:scale-95 transition-transform shadow-soft">
+              <a href="#contact" data-workshop="סדנה פרטית לאחת" class="block text-center bg-primary text-on-primary py-3 rounded-lg font-semibold text-sm active:scale-95 transition-transform shadow-soft">
                 לפרטים ותיאום המפגש האישי שלך
               </a>
             </div>
@@ -305,7 +230,10 @@
           <!-- Option 2 — mother & daughter (two photos) -->
           <article class="glass-card workshop-card rounded-xl flex flex-col h-full shadow-soft hover:-translate-y-1 transition-all duration-300 border-secondary/20">
             <div class="workshop-media-duo relative">
-              <img src="assets/images/workshop-couple-1.png" alt="סדנה זוגית — תרגול יחד">
+              <picture class="block w-full h-full">
+                <source srcset="assets/images/workshop-couple-1.webp" type="image/webp">
+                <img src="assets/images/workshop-couple-1.png" alt="סדנה זוגית — תרגול יחד" width="1024" height="683" loading="lazy" decoding="async">
+              </picture>
             </div>
             <div class="workshop-body">
               <p class="workshop-kicker">מפגש זוגי ייחודי</p>
@@ -321,9 +249,12 @@
                 <dd>זיכרון משותף ומרגש שייחרט לכן בלב, וכלים מעשיים לבניית דימוי גוף מחבק מגיל צעיר.</dd>
               </dl>
               <div class="mb-6 rounded-lg overflow-hidden">
-                <img src="assets/images/workshop-couple-result.png" alt="אם ובת — חיבור זוגי" class="w-full h-auto block">
+                <picture class="block w-full">
+                  <source srcset="assets/images/workshop-couple-result.webp" type="image/webp">
+                  <img src="assets/images/workshop-couple-result.png" alt="אם ובת — חיבור זוגי" class="w-full h-auto block" width="682" height="1024" loading="lazy" decoding="async">
+                </picture>
               </div>
-              <a href="#contact" class="block text-center bg-secondary text-on-secondary py-3 rounded-lg font-semibold text-sm active:scale-95 transition-transform">
+              <a href="#contact" data-workshop="סדנה זוגית - אם ובת" class="block text-center bg-secondary text-on-secondary py-3 rounded-lg font-semibold text-sm active:scale-95 transition-transform">
                 לשריין לנו רגע של חיבור זוגי
               </a>
             </div>
@@ -332,7 +263,10 @@
           <!-- Option 3 — group -->
           <article class="glass-card workshop-card rounded-xl flex flex-col h-full shadow-soft hover:-translate-y-1 transition-all duration-300">
             <div class="workshop-media">
-              <img src="assets/images/workshop-group.png" alt="סדנה קבוצתית — חוויה נשית">
+              <picture class="block w-full h-full">
+                <source srcset="assets/images/workshop-group.webp" type="image/webp">
+                <img src="assets/images/workshop-group.png" alt="סדנה קבוצתית — חוויה נשית" width="512" height="384" loading="lazy" decoding="async">
+              </picture>
             </div>
             <div class="workshop-body">
               <p class="workshop-kicker">קבוצתית</p>
@@ -347,7 +281,7 @@
                 <dt>התוצאה</dt>
                 <dd>ערב משחרר מלא בצחוק, חיבור נשי עמוק, וטכניקות חכמות שישנו את הדרך שבה כולכן תביטו בעצמכן מחר בבוקר.</dd>
               </dl>
-              <a href="#contact" class="block text-center border-2 border-primary text-primary py-3 rounded-lg font-semibold text-sm hover:bg-primary/5 active:scale-95 transition-all">
+              <a href="#contact" data-workshop="סדנה קבוצתית" class="block text-center border-2 border-primary text-primary py-3 rounded-lg font-semibold text-sm hover:bg-primary/5 active:scale-95 transition-all">
                 לשמירת מקום בסדנה הקרובה
               </a>
             </div>
@@ -358,7 +292,7 @@
     </section>
 
     <!-- Contact -->
-    <section class="py-16 md:py-24 bg-surface-container-highest" id="contact">
+    <section class="py-16 md:py-24 bg-surface-container-highest scroll-mt-20" id="contact">
       <div class="px-5 md:px-16 max-w-[1200px] mx-auto">
         <div class="max-w-xl mx-auto bg-surface rounded-3xl overflow-hidden shadow-soft p-8 md:p-12 lg:p-16">
           <p class="text-on-surface-variant leading-relaxed mb-3">
@@ -371,14 +305,14 @@
             <input type="hidden" name="access_key" value="153f8648-bace-41da-855a-8ae4b031c231">
             <input type="hidden" name="subject" value="פנייה חדשה מהאתר — איפור תרפי">
             <input type="hidden" name="from_name" value="איפור תרפי">
-            <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
             <div>
               <label class="block font-semibold text-sm text-on-surface mb-2" for="name">שם מלא</label>
               <input class="w-full bg-surface-container border border-outline-variant/50 focus:border-primary focus:ring-primary/20 rounded-lg p-3" id="name" name="name" type="text" placeholder="שם מלא" required minlength="2" autocomplete="name">
             </div>
             <div>
               <label class="block font-semibold text-sm text-on-surface mb-2" for="phone">מספר טלפון (וואטסאפ)</label>
-              <input class="w-full bg-surface-container border border-outline-variant/50 focus:border-primary focus:ring-primary/20 rounded-lg p-3" id="phone" name="phone" type="tel" placeholder="050-0000000" required autocomplete="tel" inputmode="tel" title="מספר ישראלי, למשל 050-1234567 או +972501234567">
+              <input class="w-full bg-surface-container border border-outline-variant/50 focus:border-primary focus:ring-primary/20 rounded-lg p-3 text-right" id="phone" name="phone" type="tel" placeholder="050-0000000" required autocomplete="tel" inputmode="tel" dir="ltr" title="מספר ישראלי, למשל 050-1234567 או +972501234567">
             </div>
             <div>
               <label class="block font-semibold text-sm text-on-surface mb-2" for="email">אימייל</label>
@@ -389,11 +323,11 @@
               <select class="w-full bg-surface-container border border-outline-variant/50 focus:border-primary focus:ring-primary/20 rounded-lg p-3" id="workshop" name="workshop" required>
                 <option value="" disabled selected hidden>בחרי מסלול</option>
                 <option value="סדנה פרטית לאחת">1. סדנה פרטית לאחת</option>
-                  <option value="סדנה זוגית - אם ובת">2. סדנה זוגית - אם ובת</option>
+                <option value="סדנה זוגית - אם ובת">2. סדנה זוגית - אם ובת</option>
                 <option value="סדנה קבוצתית">3. סדנה קבוצתית</option>
               </select>
             </div>
-            <button id="contact-submit" class="w-full bg-primary text-on-primary py-4 rounded-lg font-display font-semibold active:scale-95 transition-transform shadow-soft mt-2" type="submit">
+            <button id="contact-submit" class="w-full bg-primary text-on-primary py-4 rounded-lg font-display font-semibold active:scale-95 transition-transform shadow-soft mt-2 disabled:opacity-60 disabled:cursor-not-allowed" type="submit">
               שלחי לי פרטים ונתאם!
             </button>
             <p id="contact-result" class="text-sm text-center min-h-[1.25rem]" role="status" aria-live="polite"></p>
@@ -403,144 +337,5 @@
     </section>
 
   </main>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('opacity-100', 'translate-y-0');
-            entry.target.classList.remove('opacity-0', 'translate-y-8');
-          }
-        });
-      }, { threshold: 0.08 });
-
-      document.querySelectorAll('.glass-card').forEach(card => {
-        card.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-8');
-        observer.observe(card);
-      });
-
-      const form = document.getElementById('contact-form');
-      const result = document.getElementById('contact-result');
-      const submitBtn = document.getElementById('contact-submit');
-      if (form && result && submitBtn) {
-        const nameInput = form.querySelector('#name');
-        const phoneInput = form.querySelector('#phone');
-        const emailInput = form.querySelector('#email');
-        const workshopSelect = form.querySelector('#workshop');
-
-        /** Normalize to local Israeli digits (leading 0). */
-        const normalizeIsraeliPhone = (raw) => {
-          let digits = String(raw || '').replace(/\D/g, '');
-          if (digits.startsWith('972')) {
-            digits = digits.slice(3);
-            if (!digits.startsWith('0')) digits = '0' + digits;
-          }
-          return digits;
-        };
-
-        /** Mobile 05X… or landline 02/03/04/08/09/07X… */
-        const isValidIsraeliPhone = (raw) => {
-          const d = normalizeIsraeliPhone(raw);
-          if (/^05\d{8}$/.test(d)) return true;           // mobile
-          if (/^0[2-489]\d{7}$/.test(d)) return true;     // 02,03,04,08,09
-          if (/^07[2-9]\d{7}$/.test(d)) return true;      // 072–079
-          return false;
-        };
-
-        const isValidEmailFormat = (raw) => {
-          const email = String(raw || '').trim();
-          if (!email || email.length > 254) return false;
-          // Practical format: local@domain.tld (blocks spaces, double dots, trailing dots)
-          const re = /^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)+$/;
-          if (!re.test(email)) return false;
-          const [local, domain] = email.split('@');
-          if (!local || !domain) return false;
-          if (local.startsWith('.') || local.endsWith('.') || local.includes('..')) return false;
-          if (domain.startsWith('-') || domain.endsWith('-') || domain.includes('..')) return false;
-          return true;
-        };
-
-        const validateContactForm = () => {
-          const name = (nameInput?.value || '').trim();
-          const phone = (phoneInput?.value || '').trim();
-          const email = (emailInput?.value || '').trim();
-          const workshop = workshopSelect?.value || '';
-
-          if (!name) {
-            result.textContent = 'נא למלא שם מלא.';
-            result.className = 'text-sm text-center min-h-[1.25rem] text-red-700';
-            nameInput?.focus();
-            return false;
-          }
-          if (!isValidIsraeliPhone(phone)) {
-            result.textContent = 'נא להזין מספר טלפון ישראלי תקין (למשל 050-1234567).';
-            result.className = 'text-sm text-center min-h-[1.25rem] text-red-700';
-            phoneInput?.focus();
-            return false;
-          }
-          if (!isValidEmailFormat(email)) {
-            result.textContent = 'נא להזין כתובת אימייל תקינה (למשל name@example.com).';
-            result.className = 'text-sm text-center min-h-[1.25rem] text-red-700';
-            emailInput?.focus();
-            return false;
-          }
-          if (!workshop) {
-            result.textContent = 'נא לבחור מסלול (1, 2 או 3).';
-            result.className = 'text-sm text-center min-h-[1.25rem] text-red-700';
-            workshopSelect?.focus();
-            return false;
-          }
-          return true;
-        };
-
-        form.addEventListener('submit', async (e) => {
-          e.preventDefault();
-          if (!validateContactForm()) return;
-
-          result.textContent = 'שולחת…';
-          result.className = 'text-sm text-center min-h-[1.25rem] text-on-surface-variant';
-          submitBtn.disabled = true;
-
-          // Explicit payload — avoids honeypot/FormData quirks that can silently block mail
-          const payload = {
-            access_key: '153f8648-bace-41da-855a-8ae4b031c231',
-            subject: 'New lead from Makeup Therapy website',
-            from_name: 'Makeup Therapy',
-            name: (nameInput.value || '').trim(),
-            phone: normalizeIsraeliPhone(phoneInput.value),
-            email: (emailInput.value || '').trim().toLowerCase(),
-            workshop: workshopSelect.value,
-            botcheck: false,
-          };
-
-          try {
-            const response = await fetch('https://api.web3forms.com/submit', {
-              method: 'POST',
-              headers: {
-                'Content-Type': 'application/json',
-                Accept: 'application/json',
-              },
-              body: JSON.stringify(payload),
-            });
-            const data = await response.json();
-            if (response.ok && data.success) {
-              result.textContent = 'תודה! קיבלנו את הפרטים ונחזור אלייך בוואטסאפ בהקדם.';
-              result.className = 'text-sm text-center min-h-[1.25rem] text-primary font-medium';
-              form.reset();
-            } else {
-              result.textContent = data.message || 'משהו השתבש. נסי שוב בעוד רגע.';
-              result.className = 'text-sm text-center min-h-[1.25rem] text-red-700';
-            }
-          } catch (_) {
-            result.textContent = 'משהו השתבש. נסי שוב בעוד רגע.';
-            result.className = 'text-sm text-center min-h-[1.25rem] text-red-700';
-          } finally {
-            submitBtn.disabled = false;
-          }
-        });
-      }
-    });
-  </script>
 </body>
 </html>

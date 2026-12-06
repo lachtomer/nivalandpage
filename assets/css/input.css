@@ -1,0 +1,158 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Gveret Levin";
+  src:
+    url("../fonts/GveretLevin-Regular.woff2") format("woff2"),
+    url("../fonts/GveretLevin-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fff7fa;
+  color: #271528;
+  min-height: max(884px, 100dvh);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #8c4b55;
+  outline-offset: 2px;
+}
+
+[aria-invalid="true"] {
+  border-color: #b91c1c;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.75);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(140, 75, 85, 0.12);
+}
+
+.shadow-soft {
+  box-shadow: 0 10px 30px -5px rgba(212, 163, 163, 0.2);
+}
+
+.workshop-details dt {
+  font-weight: 600;
+  color: #8c4b55;
+  margin-top: 0.75rem;
+}
+
+.workshop-details dt:first-child {
+  margin-top: 0;
+}
+
+.workshop-details dd {
+  margin-top: 0.25rem;
+  color: #504444;
+  line-height: 1.65;
+}
+
+.workshop-card {
+  overflow: hidden;
+  padding: 0;
+}
+
+.workshop-media {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.workshop-media picture,
+.workshop-media-duo picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.workshop-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.workshop-media-duo {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.workshop-media-duo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.workshop-body {
+  padding: 1.5rem 1.75rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.workshop-kicker {
+  color: #8c4b55;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.65rem;
+}
+
+.reveal-pending {
+  opacity: 0;
+  transform: translateY(2rem);
+  transition: opacity 700ms cubic-bezier(0.4, 0, 0.2, 1), transform 700ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reveal-pending.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RTL select: native caret overlaps Hebrew text — custom arrow on the left instead */
+#workshop {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-color: #ffe7fb;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%238c4b55'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: left 0.85rem center;
+  background-size: 1.15rem 1.15rem;
+  padding-left: 2.75rem;
+  padding-right: 0.85rem;
+}
+
+#workshop::-ms-expand {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
